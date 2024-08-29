@@ -1,7 +1,7 @@
-Welcome to the Case-Study1-How-Does-a-Bike-Share-Navigate-Speedy wiki!
+Welcome to the Case-Study1-How-Does-a-Bike-Share-Navigate-Speedy!
 Case Study: How Does a Bike-Share Navigate Speedy Success
-Amit Kumar Anand
-28 December, 2022
+Amarachi Vivian Ogadimma
+28 August, 2024
 1. Introduction
 2. Scenario
 3. Phase 1: Ask
